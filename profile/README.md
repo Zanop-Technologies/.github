@@ -38,5 +38,9 @@ The kernel is built using **C++** including the OS.
 - [ ] → Last Touch: The Release
 ## License
 We are mainly licensed on:
-- ![AGPL BADGE](https://www.gnu.org/graphics/agplv3-with-text-162x68.png)
-AGPL v3.
+<div align="center">
+  <img src="https://www.gnu.org/graphics/agplv3-with-text-162x68.png" alt="AGPL v3.0" />
+  <p>Operating System & Kernel</p>
+  <img src="https://www.gnu.org/graphics/gfdl-logo-small.png" alt="GFDL v1.3" />
+  <p>Documentation</p>
+</div>
