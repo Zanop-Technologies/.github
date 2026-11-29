@@ -37,4 +37,6 @@ The kernel is built using **C++** including the OS.
 - [X] → User Space & System Calls
 - [ ] → Last Touch: The Release
 ## License
-We are licensed under the AGPL v3, check [License](LICENSE) to view details.
+We are mainly licensed on:
+- ![AGPL BADGE](https://www.gnu.org/graphics/agplv3-with-text-162x68.png)
+AGPL v3.
