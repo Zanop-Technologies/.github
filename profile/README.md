@@ -10,8 +10,9 @@
 | OSes to be Developed | Expected Date of Release | Actual Release Date |
 |-------------|----------|---------|
 | Zanop Desktop OS | `November 26, 2027/2028` | `October 4, 2026` |
-| Zanop Mobile OS | `Feburary 15, 2028` | N/A
-| Zanop Television OS | `March 12 2027` | N/A
+| Zanop Mobile OS | `Feburary 15, 2028` | N/A |
+| Zanop Television OS | `March 12 2027` | N/A |
+| Zanop Server OS | `December 2, 2026` | Discontinued in Favor of ZDOS-Mini |
 
 ## Kernel
 
