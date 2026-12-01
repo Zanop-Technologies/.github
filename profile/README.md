@@ -43,6 +43,8 @@ We are mainly licensed on:
   <p>Operating System & Kernel</p>
   <img src="https://www.gnu.org/graphics/gfdl-logo-small.png" alt="GFDL v1.3" />
   <p>Documentation</p>
+  <img src="https://creativecommons.org/wp-content/themes/vocabulary-theme/vocabulary/svg/cc/license_badges/big/by_nc_sa.svg" alt="CC BY NC SA 4.0" />
+  <p>Wiki Documentation</p>
   <img src="Image 11-29-2026 2109.png" alt="OFL License" />
   <p>Fonts</p>
 </div>
