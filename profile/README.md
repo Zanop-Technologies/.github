@@ -33,7 +33,7 @@ The kernel is built using **C++** including the OS.
 - [x] → Memory and GDT
 - [x] → Interrupts & Keyboard
 - [x] → Shell and User Interface
-- [ ] → FS and Drivers
+- [x] → FS and Drivers
 - [X] → User Space & System Calls
 - [ ] → Last Touch: The Release
 ## License
