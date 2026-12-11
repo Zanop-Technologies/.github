@@ -64,7 +64,8 @@ The kernel is built using **C++** including the OS.
 We are mainly licensed on:
 <div align="center">
   <img src="https://www.gnu.org/graphics/agplv3-with-text-162x68.png" alt="AGPL v3.0" />
-  <p>Operating System & Kernel</p>
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/License_icon-mit-88x31-2.svg/120px-License_icon-mit-88x31-2.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" alt="MIT Badge" />
+  <p>Operating System, Kernel, Syscalls & External Libraries</p>
   <img src="https://www.gnu.org/graphics/gfdl-logo-small.png" alt="GFDL v1.3" />
   <p>Documentation</p>
   <img src="https://creativecommons.org/wp-content/themes/vocabulary-theme/vocabulary/svg/cc/license_badges/big/by_nc_sa.svg" alt="CC BY NC SA 4.0" />
