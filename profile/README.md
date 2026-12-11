@@ -43,7 +43,15 @@ The kernel is built using **C++** including the OS.
 - Morimura Din
 - Hashes
 - ~~Daniel (Seto Yaki)~~ Centolinho
-  
+
+## Contact
+- `johnadman@zanop-technologies.cc.cd` — Reach out to the founder immediately.
+- `hello@zanop-technologies.cc.cd` — Talk to the team and help with the OS.
+- `admin@zanop-technologies.cc.cd` — Administrative reports and other reports.
+- `support@zanop-technologies.cc.cd` — General support inquiries and partnerships.
+- `suggestions@zanop-technologies.cc.cd` — Suggestion box for new suggestions.
+- `legal@zanop-technologies.cc.cd` — Legal inquiries (DISCLAIMER: We will only respond if the email is about copyright and etc. We are not legal advisors).
+
 ## Completed Things
 - [x] → Get the Kernel to Boot
 - [x] → Memory and GDT
