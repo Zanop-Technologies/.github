@@ -52,6 +52,17 @@ The kernel is built using **C++** including the OS.
 - `suggestions@zanop-technologies.cc.cd` — Suggestion box for new suggestions.
 - `legal@zanop-technologies.cc.cd` — Legal inquiries (DISCLAIMER: We will only respond if the email is about copyright and etc. We are not legal advisors).
 
+## Zanop Family
+```txt
+Zanop Family
+├── Zanop Kernel
+├── Zanop Desktop OS
+├── Zanop Desktop OS Mini
+├── Zanop Mobile OS
+├── Zanop Television OS
+└── ECMXS
+```
+
 ## Completed Things
 - [x] → Get the Kernel to Boot
 - [x] → Memory and GDT
