@@ -87,6 +87,8 @@ We are mainly licensed on:
   <img src="bsd-3.svg" alt="BSD 3 Clause" />
   <img src="bsd-4.svg" alt="BSD 4 Clause" />
   <p>Operating System, Kernel, Syscalls & External Libraries</p>
+  <img src="https://www.gnu.org/graphics/gplv3-or-later.png" alt="GNU GPLv3 Badge" />
+  <p>SDKs</p>
   <img src="https://www.gnu.org/graphics/gfdl-logo-small.png" alt="GFDL v1.3" />
   <p>Documentation</p>
   <img src="https://creativecommons.org/wp-content/themes/vocabulary-theme/vocabulary/svg/cc/license_badges/big/by_nc_sa.svg" alt="CC BY NC SA 4.0" />
