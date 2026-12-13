@@ -74,7 +74,8 @@ Zanop Family
 
 ## Our Official SDKs
 Zanop.go, Zanop.c, Zanop.cpp, DrinkaZappuchino are being developed, you can view their repositories here:
-- [DrinkaZappuchino](https://github.com/private09773/DrinkaZappuchino) 
+- [DrinkaZappuchino](https://github.com/private09773/DrinkaZappuchino)
+- [zanop.cpp](https://github.com/private09773/zanop.cpp/tree/main)
 
 ## License
 We are mainly licensed on:
