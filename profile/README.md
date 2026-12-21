@@ -98,7 +98,7 @@ We are mainly licensed on:
 </div>
 
 ## Sibling Branches
-- [Zanop Education](https://github.com/Zanop-Education)
+- Zanop Education
 
 ## New Here?
 Are you new here? You can start contributing to our repositories or emailing `zvca@zanop-technologies.cc.cd` to become a contributor, our contribution guidelines are at <https://zvca.zanop-technologies.cc.cd>. It also has guides on how you can structure pull requests, commits, issues, and many more.
